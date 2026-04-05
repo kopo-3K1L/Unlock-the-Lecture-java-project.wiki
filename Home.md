@@ -8,9 +8,3 @@
 - [🏗 프로젝트 아키텍처](./Architecture): 계층형 구조와 추상화 설계
 - [🕹 스테이지별 상세 가이드](./Stage-Guide): 13개 스테이지의 로직 분석
 - [🛠️ Tech Stack](./Tech-Stack): 기술 스택
-
-<br>
-
-### 🚀 Quick Start
-```bash
-./gradlew run
