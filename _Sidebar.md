@@ -2,3 +2,4 @@
 * [[Home]]
 * [[Architecture]]
 * [[Stage Guide]]
+* [[Tech Stack]]
